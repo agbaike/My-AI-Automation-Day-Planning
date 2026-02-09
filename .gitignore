@@ -1,0 +1,53 @@
+# =============================================================
+# n8n Workflow Protection
+# =============================================================
+
+# Ignore real workflow exports
+workflows/My AI Automation Day Planning.json
+workflows/*real*.json
+workflows/*secrets*.json
+workflows/*credentials*.json
+workflows/n8n-export-*.json
+
+# Allow template versions
+!workflows/*Template.json
+!workflows/*.template.json
+!workflows/*.example.json
+
+# =============================================================
+# Environment and secrets
+# =============================================================
+
+.env
+.env.*
+*.env.local
+
+# =============================================================
+# n8n local runtime folders
+# =============================================================
+
+.n8n/
+n8n/
+credentials/
+
+# =============================================================
+# Logs and temp
+# =============================================================
+
+logs/
+*.log
+.cache/
+.tmp/
+temp/
+binary-data/
+n8n-binary-data/
+
+# =============================================================
+# Editor / OS files
+# =============================================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
